@@ -1,0 +1,18 @@
+Parking Lot
+1. Handles Multiple Parking spots for vehicle to park into.
+2. On entry vehicle gets a ticket and a spots
+3. On Exit Vehicle will have to pay for the time spent according to the ticket and frees up that spot.
+
+
+Entity
+Vehicle- Behaviour Not Much Expected , it just needs to have a type such that ParkingSpot can be assigned
+Ticket- 
+Behviour(How long did vehicle stayed? Which Parking Spot was occupied? Which parking spot will be freed? What was the Vehicle type Occupying it?)
+State ID,ParkingSpot,
+ParkingSpot-Behaviour(What type of vehicle can be Parked? Is it occupied?) 
+State - ID,isOccupied,VehicleType
+ParkingLot-Behaviour(Check availability,Assigning a parking spot, Creating a ticket, FreeingUpSpace and CostCalculations)
+State - All Parking Spots,Available Parking Spots,Cost CalculationStrategy  
+
+EntryGate- generatingTicket() , findParkingSpot() , 
+ExitGate- CalculateCost(), FreeUpParkingSpot(Ticket)-
